@@ -1,0 +1,73 @@
+POST :
+
+It is one of the main commands in CRUD operation . In simple words , creating a new data in the file.
+Steps to be followed to use POST command in POSTMAN APP .
+
+1.Create a New File . 
+2.Select the POST option .
+3.Paste the URL of your website , give the name of the file in the project folder to POST the data in it.
+  	For example :http://localhost:3000/users .
+	here users is the file name in the project folder
+4.Go to body , select raw , make the JSON in text section -- meaning your writing in the JSON language.
+5.Click Send.
+
+------------------------------------------------------------------------------------------------------------
+
+🔍 GET (Read Data)
+The GET command is used to retrieve or read existing data from the server.
+
+Create a New File/Tab (in Postman).
+
+Select the GET option.
+
+Paste the URL of the resource you want to retrieve.
+
+To get all users: http://localhost:3000/users
+
+To get a single user: http://localhost:3000/users/<ID> (e.g., /users/1)
+
+Go to Body: Ensure None is selected, as GET requests do not send data in the body.
+
+Click Send.
+
+Expected Result: 200 OK and a JSON body containing the requested user data.
+
+----------------------------------------------------------------------------------------------------------------------------
+
+✏️ PUT (Update Data)
+The PUT command is used to modify or update an existing resource. It requires specifying the exact resource ID to change.
+
+Create a New File/Tab.
+
+Select the PUT option.
+
+Paste the URL including the ID of the user you want to modify:
+
+Example: http://localhost:3000/users/<ID> (e.g., /users/2)
+
+Go to Body: Select raw and set the format to JSON. Write the JSON containing only the fields you want to change.
+
+Example JSON: {"name": "Saranya Devi"}
+
+Click Send.
+
+Expected Result: 200 OK and the JSON body containing the fully updated user data.
+ 
+-------------------------------------------------------------------------------------------------------------------------
+
+❌ DELETE (Remove Data)
+The DELETE command is used to permanently remove an existing resource from the server.
+
+Create a New File/Tab.
+
+Select the DELETE option.
+
+Paste the URL including the ID of the user you want to remove:
+
+Example: http://localhost:3000/users/<ID> (e.g., /users/3)
+
+Go to Body: Ensure None is selected.
+
+Click Send.
+
+Expected Result: 204 No Content (This confirms success, as there is nothing left to send back).
